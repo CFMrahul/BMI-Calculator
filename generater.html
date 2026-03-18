@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+
+  <link rel="stylesheet" href="generater.css">
+
+</head>
+<body>
+
+  <div class="app">
+
+    <div class="card">
+
+      <header class="header">
+        <h1>🏥 BMI Calculator</h1>
+        <p>Check your Body Mass Index easily</p>
+      </header>
+
+      <form id="bmi-form">
+
+        <div class="input-group">
+          <label for="height">Height (CM)</label>
+          <input type="number" id="height" placeholder="Enter height in cm">
+        </div>
+
+        <div class="input-group">
+          <label for="weight">Weight (KG)</label>
+          <input type="number" id="weight" placeholder="Enter weight in kg">
+        </div>
+
+        <button class="btn">Calculate BMI</button>
+
+      </form>
+
+      <div id="results" class="result-box"></div>
+
+      <div id="weight-guide" class="guide">
+
+        <h3>BMI Weight Guide</h3>
+
+        <div class="guide-item" id="under">
+          Under Weight <span>Less than 18.6</span>
+        </div>
+
+        <div class="guide-item" id="normal">
+          Normal Range <span>18.6 – 24.9</span>
+        </div>
+
+        <div class="guide-item" id="over">
+          Overweight <span>Greater than 24.9</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="generater.js"></script>
+
+</body>
+</html>
